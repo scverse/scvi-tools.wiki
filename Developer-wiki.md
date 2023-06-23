@@ -1,1 +1,1 @@
-scvi-tools wiki
+Releases
